@@ -1,0 +1,265 @@
+// Curriculum Metadata for Australian Jurisdictions
+
+export interface CurriculumMetadata {
+  jurisdiction: string;
+  jurisdictionCode: string;
+  subjects: string[];
+  stages: StageInfo[];
+}
+
+export interface StageInfo {
+  label: string;
+  value: string;
+}
+
+export const CURRICULUM_METADATA: CurriculumMetadata[] = [
+  {
+    jurisdiction: "Australian Curriculum",
+    jurisdictionCode: "AC",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science",
+      "Humanities and Social Sciences (HASS)",
+      "The Arts",
+      "Technologies",
+      "Health and Physical Education",
+      "Languages",
+    ],
+    stages: [
+      { label: "Foundation", value: "foundation" },
+      { label: "Year 1", value: "year-1" },
+      { label: "Year 2", value: "year-2" },
+      { label: "Year 3", value: "year-3" },
+      { label: "Year 4", value: "year-4" },
+      { label: "Year 5", value: "year-5" },
+      { label: "Year 6", value: "year-6" },
+      { label: "Year 7", value: "year-7" },
+      { label: "Year 8", value: "year-8" },
+      { label: "Year 9", value: "year-9" },
+      { label: "Year 10", value: "year-10" },
+    ],
+  },
+  {
+    jurisdiction: "New South Wales",
+    jurisdictionCode: "NSW",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science and Technology",
+      "Human Society and Its Environment (HSIE)",
+      "Creative Arts",
+      "Personal Development, Health and Physical Education (PDHPE)",
+      "Languages",
+    ],
+    stages: [
+      { label: "Early Stage 1", value: "early-stage-1" },
+      { label: "Stage 1", value: "stage-1" },
+      { label: "Stage 2", value: "stage-2" },
+      { label: "Stage 3", value: "stage-3" },
+      { label: "Stage 4", value: "stage-4" },
+      { label: "Stage 5", value: "stage-5" },
+      { label: "Life Skills (Stage 4/5)", value: "life-skills" },
+    ],
+  },
+  {
+    jurisdiction: "Victoria",
+    jurisdictionCode: "VIC",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science",
+      "Humanities",
+      "The Arts",
+      "Technologies",
+      "Health and Physical Education",
+      "Languages",
+    ],
+    stages: [
+      { label: "Foundation", value: "foundation" },
+      { label: "Level 1", value: "level-1" },
+      { label: "Level 2", value: "level-2" },
+      { label: "Level 3", value: "level-3" },
+      { label: "Level 4", value: "level-4" },
+      { label: "Level 5", value: "level-5" },
+      { label: "Level 6", value: "level-6" },
+      { label: "Level 7", value: "level-7" },
+      { label: "Level 8", value: "level-8" },
+      { label: "Level 9", value: "level-9" },
+      { label: "Level 10", value: "level-10" },
+    ],
+  },
+  {
+    jurisdiction: "Queensland",
+    jurisdictionCode: "QLD",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science",
+      "Humanities and Social Sciences",
+      "The Arts",
+      "Technologies",
+      "Health and Physical Education",
+      "Languages",
+    ],
+    stages: [
+      { label: "Prep", value: "prep" },
+      { label: "Year 1", value: "year-1" },
+      { label: "Year 2", value: "year-2" },
+      { label: "Year 3", value: "year-3" },
+      { label: "Year 4", value: "year-4" },
+      { label: "Year 5", value: "year-5" },
+      { label: "Year 6", value: "year-6" },
+      { label: "Year 7", value: "year-7" },
+      { label: "Year 8", value: "year-8" },
+      { label: "Year 9", value: "year-9" },
+      { label: "Year 10", value: "year-10" },
+    ],
+  },
+  {
+    jurisdiction: "South Australia",
+    jurisdictionCode: "SA",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science",
+      "Humanities and Social Sciences",
+      "The Arts",
+      "Technologies",
+      "Health and Physical Education",
+      "Languages",
+    ],
+    stages: [
+      { label: "Reception", value: "reception" },
+      { label: "Year 1", value: "year-1" },
+      { label: "Year 2", value: "year-2" },
+      { label: "Year 3", value: "year-3" },
+      { label: "Year 4", value: "year-4" },
+      { label: "Year 5", value: "year-5" },
+      { label: "Year 6", value: "year-6" },
+      { label: "Year 7", value: "year-7" },
+      { label: "Year 8", value: "year-8" },
+      { label: "Year 9", value: "year-9" },
+      { label: "Year 10", value: "year-10" },
+    ],
+  },
+  {
+    jurisdiction: "Western Australia",
+    jurisdictionCode: "WA",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science",
+      "Humanities and Social Sciences",
+      "The Arts",
+      "Technologies",
+      "Health and Physical Education",
+      "Languages",
+    ],
+    stages: [
+      { label: "Pre-primary", value: "pre-primary" },
+      { label: "Year 1", value: "year-1" },
+      { label: "Year 2", value: "year-2" },
+      { label: "Year 3", value: "year-3" },
+      { label: "Year 4", value: "year-4" },
+      { label: "Year 5", value: "year-5" },
+      { label: "Year 6", value: "year-6" },
+      { label: "Year 7", value: "year-7" },
+      { label: "Year 8", value: "year-8" },
+      { label: "Year 9", value: "year-9" },
+      { label: "Year 10", value: "year-10" },
+    ],
+  },
+  {
+    jurisdiction: "Tasmania",
+    jurisdictionCode: "TAS",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science",
+      "Humanities and Social Sciences",
+      "The Arts",
+      "Technologies",
+      "Health and Physical Education",
+      "Languages",
+    ],
+    stages: [
+      { label: "Kindergarten", value: "kindergarten" },
+      { label: "Year 1", value: "year-1" },
+      { label: "Year 2", value: "year-2" },
+      { label: "Year 3", value: "year-3" },
+      { label: "Year 4", value: "year-4" },
+      { label: "Year 5", value: "year-5" },
+      { label: "Year 6", value: "year-6" },
+      { label: "Year 7", value: "year-7" },
+      { label: "Year 8", value: "year-8" },
+      { label: "Year 9", value: "year-9" },
+      { label: "Year 10", value: "year-10" },
+    ],
+  },
+  {
+    jurisdiction: "Australian Capital Territory",
+    jurisdictionCode: "ACT",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science",
+      "Humanities and Social Sciences",
+      "The Arts",
+      "Technologies",
+      "Health and Physical Education",
+      "Languages",
+    ],
+    stages: [
+      { label: "Kindergarten", value: "kindergarten" },
+      { label: "Year 1", value: "year-1" },
+      { label: "Year 2", value: "year-2" },
+      { label: "Year 3", value: "year-3" },
+      { label: "Year 4", value: "year-4" },
+      { label: "Year 5", value: "year-5" },
+      { label: "Year 6", value: "year-6" },
+      { label: "Year 7", value: "year-7" },
+      { label: "Year 8", value: "year-8" },
+      { label: "Year 9", value: "year-9" },
+      { label: "Year 10", value: "year-10" },
+    ],
+  },
+  {
+    jurisdiction: "Northern Territory",
+    jurisdictionCode: "NT",
+    subjects: [
+      "English",
+      "Mathematics",
+      "Science",
+      "Humanities and Social Sciences",
+      "The Arts",
+      "Technologies",
+      "Health and Physical Education",
+      "Languages",
+    ],
+    stages: [
+      { label: "Transition", value: "transition" },
+      { label: "Year 1", value: "year-1" },
+      { label: "Year 2", value: "year-2" },
+      { label: "Year 3", value: "year-3" },
+      { label: "Year 4", value: "year-4" },
+      { label: "Year 5", value: "year-5" },
+      { label: "Year 6", value: "year-6" },
+      { label: "Year 7", value: "year-7" },
+      { label: "Year 8", value: "year-8" },
+      { label: "Year 9", value: "year-9" },
+      { label: "Year 10", value: "year-10" },
+    ],
+  },
+];
+
+export function getCurriculumMetadata(jurisdictionCode: string): CurriculumMetadata | undefined {
+  return CURRICULUM_METADATA.find((m) => m.jurisdictionCode === jurisdictionCode);
+}
+
+export function getJurisdictionOptions() {
+  return CURRICULUM_METADATA.map((m) => ({
+    label: m.jurisdiction,
+    value: m.jurisdictionCode,
+  }));
+}
